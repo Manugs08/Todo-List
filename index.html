@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="images/favicon-32x32.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    <title>Todo-app</title>
+</head>
+<body>
+    <div class="todo-conteiner">
+        <div class="header-conteiner">
+            <div class="header__title-container">
+                <h1>TODO</h1>
+                <img src="images/icon-moon.svg" class="icon">
+            </div>
+        </div>
+        <div class="list-container">
+            <div class="form">
+                <div class="newTodo-container">
+                    <button class="checkShow"></button>
+                    <input type="text" placeholder="Create a new todo..." class="newTodo">
+                </div>
+            </div>
+        </div>
+        <div class="list-container">
+            <ul class="todoList">
+                <li class="todoItem">
+                    <div class="task-conteiner"> <button class="check"></button> <p class="todo">Complete online Javascript course</p> </div><img class="cross" src="images/icon-cross.svg"></li>
+                <li class="todoItem">
+                    <div class="task-conteiner"> <button class="check"></button> <p class="todo">Jog around the park 3x</p></div> <img class="cross" src="images/icon-cross.svg"></li>
+                <li class="todoItem">
+                    <div class="task-conteiner"> <button class="check"></button> <p class="todo">10 minutes meditation</p></div> <img class="cross" src="images/icon-cross.svg"></li>
+                <li class="todoItem">
+                    <div class="task-conteiner"> <button class="check"></button> <p class="todo">Read for 1 hour</p></div> <img class="cross" src="images/icon-cross.svg"></li>
+                <li class="todoItem">
+                    <div class="task-conteiner"><button class="check"></button> <p class="todo">Pick up groceries</p></div> <img class="cross" src="images/icon-cross.svg"></li>
+                <li class="todoItem">
+                    <div class="task-conteiner"> <button class="check"></button> <p class="todo">Complete Todo App on Frontend Mentor</p></div> <img class="cross" src="images/icon-cross.svg"></li>
+            </ul>
+        </div>
+        <div class="listStatus-container">
+            <p class="status-button all">All</p>
+            <p class="status-button active">Active</p>
+            <p class="status-button completed">Completed</p>
+
+        </div>
+        <p class="drag">Drag and drop to reorder list</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
